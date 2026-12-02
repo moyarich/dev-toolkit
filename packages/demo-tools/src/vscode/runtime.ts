@@ -107,10 +107,10 @@ export interface VSCodeCachePathOptions {
  *
  * Resolution order:
  * 1. DEMO_TOOLS_VSCODE_CACHE, when set.
- * 2. macOS: ~/Library/Caches/moya-vscode-test
- * 3. Windows: %LOCALAPPDATA%/moya-vscode-test
- * 4. Other platforms: $XDG_CACHE_HOME/moya-vscode-test
- *    (defaults to ~/.cache/moya-vscode-test).
+ * 2. macOS: ~/Library/Caches/moyarich-vscode-test-cache
+ * 3. Windows: %LOCALAPPDATA%/moyarich-vscode-test-cache
+ * 4. Other platforms: $XDG_CACHE_HOME/moyarich-vscode-test-cache
+ *    (defaults to ~/.cache/moyarich-vscode-test-cache).
  *
  * Relative XDG_CACHE_HOME values are ignored according to the
  * XDG Base Directory Specification.
@@ -133,7 +133,7 @@ export function getVSCodeCachePath({
   }
 
   if (platform === "darwin") {
-    return path.join(homeDirectory, "Library", "Caches", CACHE_DIRECTORY_NAME);
+    return path.posix.join(homeDirectory, "Library", "Caches", CACHE_DIRECTORY_NAME);
   }
 
   if (platform === "win32") {
@@ -146,11 +146,11 @@ export function getVSCodeCachePath({
   const xdgCacheHome = environment.XDG_CACHE_HOME;
 
   const cacheHome =
-    xdgCacheHome && path.isAbsolute(xdgCacheHome)
+    xdgCacheHome && path.posix.isAbsolute(xdgCacheHome)
       ? xdgCacheHome
-      : path.join(homeDirectory, ".cache");
+      : path.posix.join(homeDirectory, ".cache");
 
-  return path.join(cacheHome, CACHE_DIRECTORY_NAME);
+  return path.posix.join(cacheHome, CACHE_DIRECTORY_NAME);
 }
 
 /** Options for preparing a VS Code executable. */
