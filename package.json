@@ -9,8 +9,9 @@
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present",
+    "build:playground": "npm run prebuild && npm run build --workspace @moyarich/demo-tools && npm run build --workspace @moyarich/demo-tools-playground",
     "test": "vitest run --dir tests && npm test --workspaces --if-present",
-    "lint": "eslint \"tests/**/*.ts\" && npm run lint --workspaces --if-present",
+    "lint": "eslint \"tests/**/*.ts\" --max-warnings 0 && npm run lint --workspaces --if-present",
     "typecheck": "tsc -p tsconfig.tests.json && npm run typecheck --workspaces --if-present",
     "demo": "demo",
     "demo:list": "demo list",
