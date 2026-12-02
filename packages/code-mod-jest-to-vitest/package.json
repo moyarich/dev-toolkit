@@ -46,7 +46,11 @@
   },
   "license": "MIT",
   "author": "Moya Richards",
-  "keywords": ["codemod", "jest", "vitest"],
+  "keywords": [
+    "codemod",
+    "jest",
+    "vitest"
+  ],
   "homepage": "https://github.com/moyarich/dev-toolkit/tree/main/packages/code-mod-jest-to-vitest#readme",
   "bugs": {
     "url": "https://github.com/moyarich/dev-toolkit/issues"

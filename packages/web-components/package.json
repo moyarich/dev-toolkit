@@ -47,7 +47,11 @@
     "vitest": "^4.1.11"
   },
   "author": "Moya Richards",
-  "keywords": ["web-components", "custom-elements", "demo"],
+  "keywords": [
+    "web-components",
+    "custom-elements",
+    "demo"
+  ],
   "homepage": "https://github.com/moyarich/dev-toolkit/tree/main/packages/web-components#readme",
   "bugs": {
     "url": "https://github.com/moyarich/dev-toolkit/issues"

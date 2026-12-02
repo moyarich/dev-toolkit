@@ -38,7 +38,11 @@
   },
   "license": "MIT",
   "author": "Moya Richards",
-  "keywords": ["git", "history", "cli"],
+  "keywords": [
+    "git",
+    "history",
+    "cli"
+  ],
   "homepage": "https://github.com/moyarich/dev-toolkit/tree/main/packages/git-history-cleanup#readme",
   "bugs": {
     "url": "https://github.com/moyarich/dev-toolkit/issues"

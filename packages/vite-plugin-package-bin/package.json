@@ -38,7 +38,11 @@
   },
   "license": "MIT",
   "author": "Moya Richards",
-  "keywords": ["vite", "plugin", "cli"],
+  "keywords": [
+    "vite",
+    "plugin",
+    "cli"
+  ],
   "homepage": "https://github.com/moyarich/dev-toolkit/tree/main/packages/vite-plugin-package-bin#readme",
   "bugs": {
     "url": "https://github.com/moyarich/dev-toolkit/issues"
