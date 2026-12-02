@@ -1,7 +1,9 @@
 // Keep package-scoped release tags compatible with workspace-tools.
 export function releaseIdentity(pkg, version = pkg.manifest.version) {
   const packageName = pkg.manifest.name?.trim();
-  const packageDirectory = pkg.directory.replace(/^\.\//, "").replace(/\/$/, "");
+  const packageDirectory = pkg.directory
+    .replace(/^\.\//, "")
+    .replace(/\/$/, "");
   const resolvedVersion = version?.trim();
 
   if (!packageName) {
