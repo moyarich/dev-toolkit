@@ -6,7 +6,7 @@
   "exports": {
     ".": {
       "types": "./src/index.ts",
-      "default": "./dist/index.mjs"
+      "import": "./dist/index.mjs"
     }
   },
   "files": [
@@ -36,5 +36,11 @@
     "registry": "https://npm.pkg.github.com",
     "access": "public"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "Moya Richards",
+  "keywords": ["vite", "plugin", "cli"],
+  "homepage": "https://github.com/moyarich/dev-toolkit/tree/main/packages/vite-plugin-package-bin#readme",
+  "bugs": {
+    "url": "https://github.com/moyarich/dev-toolkit/issues"
+  }
 }

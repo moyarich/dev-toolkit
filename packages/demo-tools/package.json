@@ -65,5 +65,11 @@
   "devDependencies": {
     "@moyarich/vite-plugin-package-bin": "0.1.0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "Moya Richards",
+  "keywords": ["demo", "screenshots", "automation"],
+  "homepage": "https://github.com/moyarich/dev-toolkit/tree/main/packages/demo-tools#readme",
+  "bugs": {
+    "url": "https://github.com/moyarich/dev-toolkit/issues"
+  }
 }
