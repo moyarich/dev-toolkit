@@ -37,5 +37,15 @@
     "registry": "https://npm.pkg.github.com",
     "access": "public"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "Moya Richards",
+  "keywords": [
+    "vscode",
+    "testing",
+    "cleanup"
+  ],
+  "homepage": "https://github.com/moyarich/dev-toolkit/tree/main/packages/vscode-test-cleaner#readme",
+  "bugs": {
+    "url": "https://github.com/moyarich/dev-toolkit/issues"
+  }
 }

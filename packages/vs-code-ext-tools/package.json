@@ -41,5 +41,15 @@
   "devDependencies": {
     "@moyarich/vite-plugin-package-bin": "0.1.0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "Moya Richards",
+  "keywords": [
+    "vscode",
+    "extensions",
+    "cli"
+  ],
+  "homepage": "https://github.com/moyarich/dev-toolkit/tree/main/packages/vs-code-ext-tools#readme",
+  "bugs": {
+    "url": "https://github.com/moyarich/dev-toolkit/issues"
+  }
 }
