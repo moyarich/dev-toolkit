@@ -17,14 +17,7 @@ on:
         default: all
         options:
           - all
-          - packages/code-mod-jest-to-vitest
-          - packages/demo-tools
-          - packages/git-history-cleanup
-          - packages/readme-screenshots
-          - packages/vite-plugin-package-bin
-          - packages/vs-code-ext-tools
-          - packages/vscode-test-cleaner
-          - packages/web-components
+          - packages/example
       target-branch:
         description: Release target branch
         required: true

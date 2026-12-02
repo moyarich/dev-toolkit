@@ -17,7 +17,7 @@ test("VS Code cache path is shared across projects", () => {
       homeDirectory: "/Users/moya",
       environment: {},
     }),
-    "/Users/moya/Library/Caches/moya-vscode-test",
+    "/Users/moya/Library/Caches/moyarich-vscode-test-cache",
   );
 
   assert.equal(
@@ -26,7 +26,7 @@ test("VS Code cache path is shared across projects", () => {
       homeDirectory: "/home/moya",
       environment: {},
     }),
-    "/home/moya/.cache/moya-vscode-test",
+    "/home/moya/.cache/moyarich-vscode-test-cache",
   );
 
   assert.equal(
@@ -37,7 +37,7 @@ test("VS Code cache path is shared across projects", () => {
         LOCALAPPDATA: "C:\\Users\\moya\\AppData\\Local",
       },
     }),
-    "C:\\Users\\moya\\AppData\\Local\\moya-vscode-test",
+    "C:\\Users\\moya\\AppData\\Local\\moyarich-vscode-test-cache",
   );
 });
 
