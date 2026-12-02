@@ -19,7 +19,7 @@
     "package-lock:update": "npm install --package-lock-only --include=optional",
     "format:check": "prettier . --check",
     "format": "prettier . --write",
-    "prebuild": "npm run build --workspace @moyarich/vite-plugin-package-bin && npm run build --workspace @moyarich/web-components",
+    "prebuild": "npm run build --workspace @moyarich/web-components",
     "test:workflows": "vitest run --dir tests/workflows",
     "checks": "npm run format:check && npm run lint && npm run typecheck && npm run build && npm test && npm run deps:architecture",
     "deps:architecture": "dependency-cruiser --config .dependency-cruiser.cjs --output-type err packages apps"

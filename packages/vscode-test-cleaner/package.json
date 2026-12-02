@@ -26,7 +26,7 @@
     "commander": "^15.0.0"
   },
   "devDependencies": {
-    "@moyarich/vite-plugin-package-bin": "0.1.0"
+    "@moyarich/vite-plugin-package-bin": "git+https://github.com/moyarich/vite-package-bin.git#95e541ee607d2a8a4271807ebf37f20afde9df5a"
   },
   "repository": {
     "type": "git",
