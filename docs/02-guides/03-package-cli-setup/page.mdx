@@ -66,7 +66,7 @@ A typical package looks like:
     "fzf": "^0.5.2"
   },
   "devDependencies": {
-    "@moyarich/vite-plugin-package-bin": "git+https://github.com/moyarich/vite-package-bin.git#95e541ee607d2a8a4271807ebf37f20afde9df5a"
+    "@moyarich/vite-package-bin": "git+https://github.com/moyarich/vite-package-bin.git#95e541ee607d2a8a4271807ebf37f20afde9df5a"
   },
   "license": "MIT"
 }
@@ -119,11 +119,11 @@ The TypeScript source is the source of truth. The corresponding `bin/*.mjs` file
 
 ## Vite configuration
 
-Use `@moyarich/vite-plugin-package-bin` to discover and build CLI entry points:
+Use `@moyarich/vite-package-bin` to discover and build CLI entry points:
 
 ```ts
 import { defineConfig } from "vite";
-import { packageBinBuild } from "@moyarich/vite-plugin-package-bin";
+import { packageBinBuild } from "@moyarich/vite-package-bin";
 
 export default defineConfig({
   plugins: [
@@ -294,7 +294,7 @@ Then use the repository's reusable package release/publish workflows instead of 
 - source CLI files live under `src/cli/`
 - generated binaries live under `bin/`
 - `package.json#bin` points only to generated `.mjs` files
-- Vite uses `@moyarich/vite-plugin-package-bin`
+- Vite uses `@moyarich/vite-package-bin`
 - `tsconfig.json` uses NodeNext + strict + noEmit
 - package defines `build`, `test`, and `typecheck`
 - package metadata includes `repository.directory`
@@ -368,7 +368,7 @@ Create `packages/hello-world/package.json`:
     "access": "public"
   },
   "devDependencies": {
-    "@moyarich/vite-plugin-package-bin": "git+https://github.com/moyarich/vite-package-bin.git#95e541ee607d2a8a4271807ebf37f20afde9df5a"
+    "@moyarich/vite-package-bin": "git+https://github.com/moyarich/vite-package-bin.git#95e541ee607d2a8a4271807ebf37f20afde9df5a"
   },
   "license": "MIT"
 }
@@ -456,7 +456,7 @@ Create `packages/hello-world/vite.config.ts`:
 
 ```ts
 import { defineConfig } from "vite";
-import { packageBinBuild } from "@moyarich/vite-plugin-package-bin";
+import { packageBinBuild } from "@moyarich/vite-package-bin";
 
 export default defineConfig({
   plugins: [
@@ -658,7 +658,7 @@ src/cli/hello-world.ts
 vite.config.ts
     │
     ▼
-@moyarich/vite-plugin-package-bin
+@moyarich/vite-package-bin
     │
     ▼
 bin/hello-world.mjs
