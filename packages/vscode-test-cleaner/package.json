@@ -25,9 +25,6 @@
     "chalk": "^6.0.1",
     "commander": "^15.0.0"
   },
-  "devDependencies": {
-    "@moyarich/vite-plugin-package-bin": "git+https://github.com/moyarich/vite-package-bin.git#95e541ee607d2a8a4271807ebf37f20afde9df5a"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/moyarich/dev-toolkit.git",

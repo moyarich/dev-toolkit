@@ -36,9 +36,6 @@
     "registry": "https://npm.pkg.github.com",
     "access": "public"
   },
-  "devDependencies": {
-    "@moyarich/vite-plugin-package-bin": "git+https://github.com/moyarich/vite-package-bin.git#95e541ee607d2a8a4271807ebf37f20afde9df5a"
-  },
   "license": "MIT",
   "author": "Moya Richards",
   "keywords": [
