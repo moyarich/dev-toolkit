@@ -15,7 +15,7 @@ Node.js development packages and command-line tools maintained in this monorepo.
 - [Git history cleanup](packages/git-history-cleanup/README.md) — inspect historical blobs and select paths for safe history cleanup.
 - [VS Code test cleaner](packages/vscode-test-cleaner/README.md) — clean test installations.
 - [Demo tools](packages/demo-tools/README.md) — build repeatable demos, screenshots, and recordings.
-- [Vite package-bin plugin](packages/vite-plugin-package-bin/README.md) — create package executables.
+- [Vite package-bin plugin](https://github.com/moyarich/vite-package-bin) — create package executables.
 - [README screenshots](packages/readme-screenshots/README.md) — capture documentation screenshots.
 - [VS Code extension tools](packages/vs-code-ext-tools/README.md) — build and test extensions.
 

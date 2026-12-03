@@ -9,7 +9,6 @@ const distPackages = [
   "code-mod-jest-to-vitest",
   "demo-tools",
   "readme-screenshots",
-  "vite-plugin-package-bin",
   "vs-code-ext-tools",
   "web-components",
 ];
