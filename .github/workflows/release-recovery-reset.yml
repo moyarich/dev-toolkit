@@ -21,7 +21,6 @@ on:
           - packages/demo-tools
           - packages/git-history-cleanup
           - packages/readme-screenshots
-          - packages/vite-plugin-package-bin
           - packages/vs-code-ext-tools
           - packages/vscode-test-cleaner
           - packages/web-components
