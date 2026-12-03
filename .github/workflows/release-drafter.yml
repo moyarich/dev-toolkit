@@ -232,7 +232,7 @@ jobs:
 
           node --experimental-strip-types --input-type=module <<'NODE'
           import { readFileSync, writeFileSync } from "node:fs";
-          import { releaseIdentity } from "./packages/workspace-tools/src/release-identity.ts";
+          import { releaseIdentity } from "./.github/scripts/release-identity.mjs";
 
           const template = readFileSync(
             ".github/release-drafter-package-template.yml",
@@ -333,7 +333,7 @@ jobs:
                 PACKAGE_DIRECTORY="$PACKAGE_DIRECTORY" \
                 VERSION="$WOULD_VERSION" \
                 node --experimental-strip-types --input-type=module <<'NODE'
-          import { releaseIdentity } from "./packages/workspace-tools/src/release-identity.ts";
+          import { releaseIdentity } from "./.github/scripts/release-identity.mjs";
 
           process.stdout.write(
             JSON.stringify(
@@ -463,7 +463,7 @@ jobs:
             PACKAGE_DIRECTORY="$PACKAGE_DIRECTORY" \
             VERSION="$VERSION" \
             node --experimental-strip-types --input-type=module <<'NODE'
-          import { releaseIdentity } from "./packages/workspace-tools/src/release-identity.ts";
+          import { releaseIdentity } from "./.github/scripts/release-identity.mjs";
 
           process.stdout.write(
             JSON.stringify(
