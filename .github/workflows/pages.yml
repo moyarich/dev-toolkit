@@ -13,12 +13,12 @@ on:
       - "package.json"
       - "package-lock.json"
   workflow_dispatch:
-
     inputs:
       show-input-summary:
         description: Show workflow input parameters
         type: boolean
         default: true
+
 permissions:
   contents: read
   packages: read
