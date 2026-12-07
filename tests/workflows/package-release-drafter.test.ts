@@ -197,3 +197,17 @@ test("automation-owned release drafts are marked as candidates", () => {
     /dev-toolkit-release-draft:candidate package=\{\{PACKAGE_NAME\}\}/,
   );
 });
+
+test("release identity helper exists for every draft workflow import", () => {
+  const imports = [
+    ...workflow.matchAll(/import \{ releaseIdentity \} from "([^"]+)";/g),
+  ];
+  assert.equal(imports.length, 3);
+  for (const [, path] of imports) {
+    assert.equal(path, "./.github/scripts/release-identity.mjs");
+    assert.match(
+      readFileSync(resolve(root, path), "utf8"),
+      /export function releaseIdentity/,
+    );
+  }
+});
