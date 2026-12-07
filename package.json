@@ -19,13 +19,14 @@
     "package-lock:update": "npm install --package-lock-only --include=optional",
     "format:check": "prettier . --check",
     "format": "prettier . --write",
-    "prebuild": "npm run build --workspace @moyarich/vite-plugin-package-bin && npm run build --workspace @moyarich/web-components",
+    "prebuild": "npm run build --workspace @moyarich/web-components",
     "test:workflows": "vitest run --dir tests/workflows",
     "checks": "npm run format:check && npm run lint && npm run typecheck && npm run build && npm test && npm run deps:architecture",
     "deps:architecture": "dependency-cruiser --config .dependency-cruiser.cjs --output-type err packages apps"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@moyarich/vite-package-bin": "git+https://github.com/moyarich/vite-package-bin.git#95e541ee607d2a8a4271807ebf37f20afde9df5a",
     "@types/node": "^26.6.3",
     "@types/vscode": "^1.138.0",
     "@vscode/test-electron": "^3.1.0",
