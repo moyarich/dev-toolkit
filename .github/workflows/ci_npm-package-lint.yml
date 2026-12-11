@@ -1,7 +1,7 @@
 name: CI / npm package lint
 on:
   push:
-    branches: [main]
+    branches: [ main ]
     paths:
       - "packages/**"
       - "apps/**"
@@ -29,7 +29,9 @@ on:
         required: false
         default: ""
 concurrency:
-  group: ci-npm-package-lint-${{ github.repository }}-${{ github.workflow_ref }}-${{ github.event_name == 'pull_request' && github.event.pull_request.number || github.run_id }}
+  group: ci-npm-package-lint-${{ github.repository }}-${{ github.workflow_ref
+    }}-${{ github.event_name == 'pull_request' &&
+    github.event.pull_request.number || github.run_id }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 permissions:
   contents: read
@@ -51,4 +53,4 @@ jobs:
     with:
       checkout-sha: ${{ inputs.checkout-sha }}
       expected-author: "Moya Richards"
-      browser-only-packages: '["@moyarich/web-components"]'
+      browser-only-packages: "[\"@moyarich/web-components\"]"
